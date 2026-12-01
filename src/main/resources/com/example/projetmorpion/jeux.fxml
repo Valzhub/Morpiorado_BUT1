@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="516.0" prefWidth="696.0" style="-fx-background-repeat: no-repeat;" styleClass="BackGroundJeux" stylesheets="@jeux.css" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.projetmorpion.JeuxController">
+   <children>
+      <VBox layoutX="22.0" layoutY="21.0" prefHeight="496.0" prefWidth="666.0">
+         <children>
+            <VBox prefHeight="82.0" prefWidth="674.0">
+               <children>
+                  <HBox prefHeight="102.0" prefWidth="950.0">
+                     <children>
+                        <VBox prefHeight="80.0" prefWidth="374.0">
+                           <children>
+                              <Label fx:id="NameOneGame" alignment="BOTTOM_CENTER" prefHeight="55.0" prefWidth="117.0" text="( Joueur 1 )">
+                                 <VBox.margin>
+                                    <Insets left="168.0" />
+                                 </VBox.margin>
+                                 <font>
+                                    <Font name="Georgia Italic" size="20.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="ScorePlayerOne" alignment="CENTER" prefHeight="0.0" prefWidth="155.0" text="0">
+                                 <VBox.margin>
+                                    <Insets left="149.0" />
+                                 </VBox.margin>
+                                 <font>
+                                    <Font name="Georgia Italic" size="21.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                        </VBox>
+                        <VBox prefHeight="86.0" prefWidth="113.0">
+                           <children>
+                              <Label alignment="CENTER" prefHeight="80.0" prefWidth="54.0" text="VS">
+                                 <font>
+                                    <Font size="20.0" />
+                                 </font>
+                                 <VBox.margin>
+                                    <Insets />
+                                 </VBox.margin>
+                              </Label>
+                           </children>
+                        </VBox>
+                        <VBox prefHeight="80.0" prefWidth="389.0">
+                           <children>
+                              <Label fx:id="NameTwoGame" alignment="BOTTOM_CENTER" prefHeight="38.0" prefWidth="120.0" text="( Joueur 2 )">
+                                 <font>
+                                    <Font name="Georgia Italic" size="20.0" />
+                                 </font>
+                                 <VBox.margin>
+                                    <Insets left="16.0" top="30.0" />
+                                 </VBox.margin></Label>
+                              <Label fx:id="ScorePlayerTwo" alignment="CENTER" prefHeight="110.0" prefWidth="119.0" text="0">
+                                 <font>
+                                    <Font name="Georgia Italic" size="21.0" />
+                                 </font>
+                                 <VBox.margin>
+                                    <Insets left="17.0" />
+                                 </VBox.margin></Label>
+                           </children>
+                        </VBox>
+                     </children>
+                     <VBox.margin>
+                        <Insets bottom="10.0" />
+                     </VBox.margin></HBox>
+               </children>
+            </VBox>
+            <VBox prefHeight="293.0" prefWidth="639.0">
+               <children>
+                  <HBox prefHeight="288.0" prefWidth="686.0">
+                     <children>
+                        <GridPane focusTraversable="true" prefHeight="314.0" prefWidth="555.0" style="-fx-background-color: null" styleClass="BoutonGridPane" stylesheets="@jeux.css">
+                          <columnConstraints>
+                              <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                          </columnConstraints>
+                          <rowConstraints>
+                            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                          </rowConstraints>
+                           <children>
+                              <Button mnemonicParsing="false" onAction="#OnClick1" prefHeight="154.0" prefWidth="216.0" style="-fx-background-color: null; -fx-border-width: 0px 3px 3px 0px; -fx-border-color: #422c1d;">
+                                 <graphic>
+                                    <Label fx:id="Case1">
+                                       <font>
+                                          <Font size="60.0" />
+                                       </font></Label>
+                                 </graphic>
+                                 <font>
+                                    <Font name="Georgia Italic" size="12.0" />
+                                 </font>
+                              </Button>
+                              <Button mnemonicParsing="false" onAction="#OnClick2" prefHeight="154.0" prefWidth="216.0" style="-fx-background-color: null; -fx-border-width: 0px 3px 3px 0px; -fx-border-color: #422c1d;" GridPane.columnIndex="1">
+                                 <graphic>
+                                    <Label fx:id="Case2">
+                                       <font>
+                                          <Font size="60.0" />
+                                       </font></Label>
+                                 </graphic>
+                                 <font>
+                                    <Font name="Georgia Italic" size="12.0" />
+                                 </font>
+                              </Button>
+                              <Button mnemonicParsing="false" onAction="#OnClick3" prefHeight="86.0" prefWidth="209.0" style="-fx-background-color: null; -fx-border-width: 0px 0px 3px 0px; -fx-border-color: #422c1d;" GridPane.columnIndex="2">
+                                 <graphic>
+                                    <Label fx:id="Case3">
+                                       <font>
+                                          <Font size="60.0" />
+                                       </font></Label>
+                                 </graphic>
+                                 <font>
+                                    <Font name="Georgia Italic" size="12.0" />
+                                 </font>
+                              </Button>
+                              <Button mnemonicParsing="false" onAction="#OnClick4" prefHeight="154.0" prefWidth="216.0" style="-fx-background-color: null; -fx-border-color: #422c1d; -fx-border-width: 0 3px 0px 0;" GridPane.rowIndex="1">
+                                 <graphic>
+                                    <Label fx:id="Case4">
+                                       <font>
+                                          <Font size="60.0" />
+                                       </font></Label>
+                                 </graphic>
+                                 <font>
+                                    <Font name="Georgia Italic" size="12.0" />
+                                 </font>
+                              </Button>
+                              <Button mnemonicParsing="false" onAction="#OnClick5" prefHeight="154.0" prefWidth="216.0" style="-fx-background-color: whinnullle; -fx-border-color: #422c1d; -fx-border-width: 0 3px 0 0;" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                                 <graphic>
+                                    <Label fx:id="Case5">
+                                       <font>
+                                          <Font size="60.0" />
+                                       </font></Label>
+                                 </graphic>
+                                 <font>
+                                    <Font name="Georgia Italic" size="12.0" />
+                                 </font>
+                              </Button>
+                              <Button mnemonicParsing="false" onAction="#OnClick6" prefHeight="154.0" prefWidth="216.0" style="-fx-background-color: null; -fx-border-color: #422c1dgreyd; -fx-border-width: 0 0 0 0;" GridPane.columnIndex="2" GridPane.rowIndex="1">
+                                 <graphic>
+                                    <Label fx:id="Case6">
+                                       <font>
+                                          <Font size="60.0" />
+                                       </font></Label>
+                                 </graphic>
+                                 <font>
+                                    <Font name="Georgia Italic" size="12.0" />
+                                 </font>
+                              </Button>
+                              <Button mnemonicParsing="false" onAction="#OnClick7" prefHeight="154.0" prefWidth="216.0" style="-fx-background-color: null; -fx-border-color: #422c1d; -fx-border-width: 3px 3px 0 0;" GridPane.rowIndex="2">
+                                 <graphic>
+                                    <Label fx:id="Case7">
+                                       <font>
+                                          <Font size="60.0" />
+                                       </font></Label>
+                                 </graphic>
+                                 <font>
+                                    <Font name="Georgia Italic" size="12.0" />
+                                 </font>
+                              </Button>
+                              <Button mnemonicParsing="false" onAction="#OnClick8" prefHeight="90.0" prefWidth="186.0" style="-fx-background-color: whnullte; -fx-border-width: 3px 3px 0 0px; -fx-border-color: #422c1d;" GridPane.columnIndex="1" GridPane.rowIndex="2">
+                                 <graphic>
+                                    <Label fx:id="Case8">
+                                       <font>
+                                          <Font size="60.0" />
+                                       </font></Label>
+                                 </graphic>
+                                 <font>
+                                    <Font name="Georgia Italic" size="12.0" />
+                                 </font>
+                              </Button>
+                              <Button mnemonicParsing="false" onAction="#OnClick9" prefHeight="154.0" prefWidth="216.0" style="-fx-background-color: null; -fx-border-color: #422c1d; -fx-border-width: 3px 0 0 0;" GridPane.columnIndex="2" GridPane.rowIndex="2">
+                                 <graphic>
+                                    <Label fx:id="Case9">
+                                       <font>
+                                          <Font size="60.0" />
+                                       </font></Label>
+                                 </graphic>
+                                 <font>
+                                    <Font name="Georgia Italic" size="12.0" />
+                                 </font>
+                              </Button>
+                           </children>
+                        </GridPane>
+                     </children>
+                     <VBox.margin>
+                        <Insets left="46.0" />
+                     </VBox.margin>
+                  </HBox>
+               </children>
+            </VBox>
+            <VBox prefHeight="114.0" prefWidth="666.0">
+               <children>
+                  <HBox prefHeight="102.0" prefWidth="666.0">
+                     <children>
+                        <Label alignment="CENTER_RIGHT" prefHeight="24.0" prefWidth="130.0" text="Au tour de :" textFill="#e1d8cd">
+                           <HBox.margin>
+                              <Insets left="150.0" right="5.0" top="40.0" />
+                           </HBox.margin>
+                           <font>
+                              <Font name="Georgia Bold Italic" size="20.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="AuTourDe" prefHeight="40.0" prefWidth="137.0" text="( Joueur )" textFill="#e1d8cd">
+                           <HBox.margin>
+                              <Insets left="20.0" top="30.0" />
+                           </HBox.margin>
+                           <font>
+                              <Font name="Georgia Bold Italic" size="20.0" />
+                           </font>
+                        </Label>
+                        <Label prefHeight="99.0" prefWidth="3.0" text="{" textFill="#e1d8cd">
+                           <font>
+                              <Font name="Georgia Bold" size="25.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="AuTourDeSymbole" alignment="CENTER" prefHeight="60.0" prefWidth="38.0" textFill="#e1d8cd">
+                           <HBox.margin>
+                              <Insets top="20.0" />
+                           </HBox.margin>
+                           <font>
+                              <Font name="System Bold" size="20.0" />
+                           </font>
+                        </Label>
+                        <Label prefHeight="98.0" prefWidth="28.0" text="}" textFill="#e1d8cd">
+                           <font>
+                              <Font name="Georgia Bold" size="25.0" />
+                           </font>
+                        </Label>
+                     </children>
+                     <VBox.margin>
+                        <Insets bottom="15.0" />
+                     </VBox.margin>
+                  </HBox>
+               </children>
+            </VBox>
+         </children>
+      </VBox>
+      <MenuBar layoutX="-2.0" layoutY="-2.0" prefHeight="32.0" prefWidth="696.0" style="-fx-background-color: #50341f;">
+        <menus>
+            <Menu mnemonicParsing="false" styleClass="BoutonMenuBar" text="Fermer le jeu">
+              <items>
+                <MenuItem mnemonicParsing="false" onAction="#OnClickClose" text="OK ?" />
+              </items>
+            </Menu>
+            <Menu mnemonicParsing="false" text="Rénitialiser le jeu">
+              <items>
+                <MenuItem mnemonicParsing="false" onAction="#OnClickRenit" text="OK ?" />
+              </items>
+            </Menu>
+            <Menu mnemonicParsing="false" text="Help">
+              <items>
+                <MenuItem mnemonicParsing="false" onAction="#OnClickHelp" text="OK ?" />
+              </items>
+            </Menu>
+        </menus>
+      </MenuBar>
+   </children>
+</AnchorPane>

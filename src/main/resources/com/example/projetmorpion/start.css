@@ -1,0 +1,32 @@
+.AnchorPane{
+    -fx-background-image : url(BackGroundWestern.jpg);
+    -fx-background-repeat: no-repeat;
+    -fx-background-size: cover;
+    -fx-background-position: center center;
+}
+
+.bouton1 {
+    -fx-background-color: #ffebcf;
+    -fx-font-size: 18px;
+    -fx-font-family: "Georgia";
+    -fx-font-weight: bold;
+}
+
+.bouton1:hover {
+    -fx-background-color: black; /* Change la couleur au survol */
+    -fx-cursor: hand; /* Curseur main */
+    -fx-effect: dropshadow(gaussian, #4e4e4e, 15, 0, 2, 2); /* Ombre au survol */
+}
+
+.bouton2 {
+    -fx-background-color: #ffebcf;
+    -fx-font-size: 18px;
+    -fx-font-family: "Georgia";
+    -fx-font-weight: bold;
+}
+
+.bouton2:hover {
+    -fx-background-color: #c0c0c0; /* Change la couleur au survol */
+    -fx-cursor: hand; /* Curseur main */
+    -fx-effect: dropshadow(gaussian, #4e4e4e, 15, 0, 2, 2); /* Ombre au survol */
+}

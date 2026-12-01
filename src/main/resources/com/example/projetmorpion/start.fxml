@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="432.0" prefWidth="800.0" styleClass="AnchorPane" stylesheets="@start.css" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.projetmorpion.startController">
+   <children>
+      <Label layoutX="300.0" layoutY="14.0" prefHeight="58.0" prefWidth="238.0" text="Morpiorado">
+         <font>
+            <Font name="Georgia Italic" size="40.0" />
+         </font>
+      </Label>
+      <Button layoutX="158.0" layoutY="216.0" mnemonicParsing="false" onAction="#OnClick1Joueur" prefHeight="66.0" prefWidth="197.0" style="-fx-background-color: #eab676; -fx-cursor: hand;" styleClass="bouton1" text="1 joueur">
+         <cursor>
+            <Cursor fx:constant="DEFAULT" />
+         </cursor>
+         <effect>
+            <DropShadow height="30.36" radius="17.09" width="40.0" />
+         </effect>
+         <font>
+            <Font name="Georgia" size="17.0" />
+         </font>
+      </Button>
+      <Button layoutX="462.0" layoutY="216.0" mnemonicParsing="false" onAction="#OnClickJoueur2" prefHeight="66.0" prefWidth="197.0" style="-fx-background-color: #eab676; -fx-cursor: hand;" styleClass="bouton2" text="2 joueurs">
+         <effect>
+            <DropShadow height="42.06" radius="20.015" width="40.0" />
+         </effect>
+         <font>
+            <Font name="Georgia" size="18.0" />
+         </font>
+      </Button>
+      <Button layoutX="24.0" layoutY="368.0" mnemonicParsing="false" prefHeight="39.0" prefWidth="62.0" style="-fx-background-color: #F8D6AD; -fx-opacity: 80%; -fx-cursor: hand;" text="Exit">
+         <effect>
+            <DropShadow height="37.5" radius="18.875" width="40.0">
+               <color>
+                  <Color red="0.9176470637321472" green="0.7137255072593689" blue="0.4627451002597809" />
+               </color>
+            </DropShadow>
+         </effect>
+         <font>
+            <Font name="Georgia Bold Italic" size="12.0" />
+         </font>
+      </Button>
+      <Button layoutX="715.0" layoutY="368.0" mnemonicParsing="false" onAction="#OnClickHelp" prefHeight="39.0" prefWidth="62.0" style="-fx-background-color: #F8D6AD; -fx-opacity: 80%; -fx-cursor: hand;" text="Help">
+         <effect>
+            <DropShadow height="35.25" radius="18.3125" width="40.0">
+               <color>
+                  <Color red="0.9176470637321472" green="0.7137255072593689" blue="0.4627451002597809" />
+               </color>
+            </DropShadow>
+         </effect>
+         <font>
+            <Font name="Georgia Bold Italic" size="12.0" />
+         </font>
+      </Button>
+      <Pane layoutX="286.0" layoutY="131.0" prefHeight="22.0" prefWidth="46.0" style="-fx-background-color: #d5ded9; -fx-background-radius: 10%;" />
+      <Label layoutX="257.0" layoutY="91.0" prefHeight="80.0" prefWidth="324.0" text="&quot;Il fut un temps, dans les terres brûlées du Far West, où les cow-boys réglaient leurs comptes autour d'une simple partie de Mopiorado...&quot;" textAlignment="CENTER" wrapText="true">
+         <font>
+            <Font name="Georgia Italic" size="15.0" />
+         </font>
+      </Label>
+      <Pane layoutX="292.0" layoutY="88.0" prefHeight="8.0" prefWidth="13.0" style="-fx-background-color: #d5ded9; -fx-background-radius: 10%;" />
+   </children>
+</AnchorPane>

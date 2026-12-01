@@ -1,0 +1,23 @@
+.BackGroundJeux {
+    -fx-background-image: url("BackGroundOfJeuxController.jpg");
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center center;
+}
+
+/* Change la couleur des noms de menus (ex: "Fermer le jeu") */
+.menu > .label {
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+}
+
+/* Change la couleur des éléments dans le menu déroulant (ex: "OK ?") */
+.menu-item > .label {
+    -fx-text-fill:  #422c1d;
+    -fx-font-size: 10px;
+}
+
+.BoutonGridPane{
+    -fx-font-family: "Segoe UI Emoji";
+
+}
+

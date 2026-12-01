@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="305.0" prefWidth="735.0" styleClass="BackGround" stylesheets="@ScoreBoard.css" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.projetmorpion.HelpController">
+   <children>
+      <Label layoutX="216.0" layoutY="13.0" text="&quot;Les Lois du Far West&quot; ">
+         <font>
+            <Font name="Georgia Bold Italic" size="25.0" />
+         </font>
+      </Label>
+      <Label layoutX="71.0" layoutY="44.0" prefHeight="54.0" prefWidth="593.0" text="Objectif : Aligner trois symboles (Sheriff ou Bandit) horizontalement, verticalement ou en diagonale pour remporter le duel." textAlignment="CENTER" wrapText="true">
+         <font>
+            <Font name="Georgia Bold" size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="118.0" layoutY="120.0" text="Les joueurs : Le shérif et le bandit s’affrontent, chacun jouant à son tour.">
+         <font>
+            <Font name="Georgia" size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="107.0" layoutY="153.0" text="Le terrain : Un plateau de 3x3 cases, représentant le désert où se déroule le duel">
+         <font>
+            <Font name="Georgia" size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="126.0" layoutY="185.0" text="Le tour de jeu : Chaque joueur choisit une case vide et place son symbole.">
+         <font>
+            <Font name="Georgia" size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="132.0" layoutY="218.0" text="La victoire : Le premier à aligner 3 symboles identiques gagne la partie.">
+         <font>
+            <Font name="Georgia" size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="70.0" layoutY="253.0" text="Match nul : Si toutes les cases sont remplies sans vainqueur, la partie se termine en égalité.">
+         <font>
+            <Font name="Georgia" size="15.0" />
+         </font>
+      </Label>
+      <Separator layoutX="258.0" layoutY="107.0" prefWidth="200.0" style="-fx-border-color: black;" />
+      <Separator layoutX="258.0" layoutY="286.0" prefWidth="200.0" style="-fx-border-color: black;" />
+      <Button mnemonicParsing="false" onAction="#OnClickExit" prefHeight="86.0" prefWidth="82.0" style="-fx-background-color: null; -fx-cursor: hand;" text="&lt;">
+         <font>
+            <Font name="Georgia Bold" size="40.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

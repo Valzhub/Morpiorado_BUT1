@@ -1,0 +1,20 @@
+.QuiCommence{
+    -fx-background-image: url(BackGroundOfWhoStart.jpg);
+    -fx-background-repeat: no-repeat;
+    -fx-background-size: cover;
+    -fx-background-position: center center;
+
+}
+
+.Les3Boutons:hover{
+    -fx-background-color: black; /* Change la couleur au survol */
+    -fx-cursor: hand; /* Curseur main */
+    -fx-effect: dropshadow(gaussian, #4e4e4e, 15, 0, 2, 2); /* Ombre au survol */
+
+}
+.Les3Boutons:focused {
+    -fx-border-width: 3px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-effect: dropshadow(gaussian, black, 25, 0.5, 0, 0);
+}

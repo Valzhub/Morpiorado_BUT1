@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="347.0" prefWidth="492.0" styleClass="BackGroundFinish" stylesheets="@finish.css" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.projetmorpion.FinishController">
+   <children>
+      <VBox prefHeight="347.0" prefWidth="492.0">
+         <children>
+            <Label alignment="BASELINE_RIGHT" contentDisplay="RIGHT" prefHeight="58.0" prefWidth="497.0" text="&quot;Dans ce pays sans loi, un cavalier s’est dressé… et n’est jamais tombé.&quot;" textAlignment="CENTER" textFill="#422c1d" wrapText="true">
+               <font>
+                  <Font name="Georgia Italic" size="17.0" />
+               </font>
+               <VBox.margin>
+                  <Insets left="150.0" />
+               </VBox.margin>
+            </Label>
+            <Label alignment="CENTER" prefHeight="19.0" prefWidth="342.0" text="Nous avons un nouveau Roi du Revolver :">
+               <font>
+                  <Font name="Georgia Italic" size="15.0" />
+               </font>
+               <VBox.margin>
+                  <Insets left="150.0" />
+               </VBox.margin>
+            </Label>
+            <Label fx:id="winnerLabel" alignment="CENTER" prefHeight="27.0" prefWidth="342.0" text="( Joueur )">
+               <font>
+                  <Font name="Georgia Bold Italic" size="18.0" />
+               </font>
+               <VBox.margin>
+                  <Insets left="150.0" />
+               </VBox.margin>
+            </Label>
+            <HBox prefHeight="65.0" prefWidth="492.0">
+               <children>
+                  <Label alignment="CENTER_RIGHT" prefHeight="30.0" prefWidth="370.0" text="Nombre de victimes :">
+                     <HBox.margin>
+                        <Insets right="10.0" />
+                     </HBox.margin>
+                     <font>
+                        <Font name="Georgia Pro" size="15.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="WinnerScore" prefHeight="28.0" prefWidth="130.0" text="&quot;Score&quot;">
+                     <font>
+                        <Font name="Georgia Bold" size="15.0" />
+                     </font>
+                  </Label>
+               </children>
+            </HBox>
+            <VBox prefHeight="174.0" prefWidth="492.0">
+               <children>
+                  <Button mnemonicParsing="false" onAction="#OnClickRejouer" prefHeight="54.0" prefWidth="170.0" style="-fx-background-color: #8b918b; -fx-cursor: hand;" text="Rejouer" textFill="WHITE">
+                     <VBox.margin>
+                        <Insets left="165.0" />
+                     </VBox.margin>
+                     <effect>
+                        <DropShadow />
+                     </effect>
+                     <font>
+                        <Font name="Georgia Italic" size="15.0" />
+                     </font>
+                  </Button>
+                  <HBox prefHeight="84.0" prefWidth="492.0">
+                     <children>
+                        <Button mnemonicParsing="false" onAction="#OnClickQuitter" prefHeight="30.0" prefWidth="126.0" style="-fx-background-color: grey; -fx-opacity: 70%; -fx-cursor: hand;" text="Quitter" textFill="WHITE">
+                           <HBox.margin>
+                              <Insets left="10.0" top="80.0" />
+                           </HBox.margin>
+                           <effect>
+                              <DropShadow />
+                           </effect>
+                           <font>
+                              <Font name="Georgia Italic" size="12.0" />
+                           </font>
+                        </Button>
+                        <Button mnemonicParsing="false" onAction="#OnClickBoard" prefHeight="31.0" prefWidth="126.0" style="-fx-background-color: grey; -fx-opacity: 70%; -fx-cursor: hand;" text="Tableau des scores" textFill="WHITE">
+                           <HBox.margin>
+                              <Insets left="220.0" top="80.0" />
+                           </HBox.margin>
+                           <effect>
+                              <DropShadow />
+                           </effect>
+                           <font>
+                              <Font name="Georgia Italic" size="12.0" />
+                           </font>
+                        </Button>
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>
